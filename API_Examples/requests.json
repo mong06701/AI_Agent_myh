@@ -1,0 +1,4 @@
+{
+  "seoul.json": "https://archive-api.open-meteo.com/v1/archive?latitude=37.5665&longitude=126.978&start_date=2025-06-01&end_date=2025-06-14&daily=temperature_2m_mean%2Cprecipitation_sum&timezone=Asia%2FSeoul&models=era5",
+  "busan.json": "https://archive-api.open-meteo.com/v1/archive?latitude=35.1796&longitude=129.0756&start_date=2025-06-01&end_date=2025-06-14&daily=temperature_2m_mean%2Cprecipitation_sum&timezone=Asia%2FSeoul&models=era5"
+}

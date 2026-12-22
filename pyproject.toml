@@ -1,0 +1,18 @@
+[project]
+name = "ai-agent"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "ipywidgets>=8.1.9",
+    "matplotlib>=3.11.2",
+    "mcp[cli]>=2,<3",
+    "openai==3.69.1",
+    "openai-agents==0.27.0",
+    "pandas>=3.1.2",
+    "python-dotenv>=1,<2",
+    "seaborn>=0.13.2",
+    "tqdm>=4.70.1",
+]
