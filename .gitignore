@@ -12,5 +12,8 @@ wheels/
 # API keys
 .env
 
-# data files
+# data files(노트북, .py만 업로드)
 *.csv
+
+# json files
+*.json
